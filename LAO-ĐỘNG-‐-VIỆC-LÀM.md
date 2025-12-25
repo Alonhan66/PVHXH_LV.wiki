@@ -1,0 +1,1 @@
+[[text](url)](https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-21-2025-TT-BNV-huong-dan-nghiep-vu-cong-tac-to-chuc-bau-cu-dai-bieu-Quoc-hoi-khoa-XVI-677131.aspx#:~:text=S%E1%BB%91%3A-,21/2025/TT%2DBNV,-H%C3%A0%20N%E1%BB%99i%2C%20ng%C3%A0y)
